@@ -10,9 +10,11 @@ const MissionSection = () => {
             <div className="glassmorphic rounded-xl p-6 aspect-square relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-accent/10 to-transparent opacity-80"></div>
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 md:w-40 md:h-40 bg-accent/20 rounded-full flex items-center justify-center">
-                <div className="w-24 h-24 md:w-32 md:h-32 bg-accent/30 rounded-full flex items-center justify-center">
-                  <div className="text-white text-3xl md:text-4xl">💬</div>
-                </div>
+                <img 
+                  src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                  alt="AI Crypto Technology" 
+                  className="w-full h-full object-cover rounded-full"
+                />
               </div>
             </div>
           </ScrollAnimate>
