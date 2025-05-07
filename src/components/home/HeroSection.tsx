@@ -149,8 +149,8 @@ const HeroSection = () => {
           <div className="mt-16 md:mt-20 relative max-w-5xl mx-auto">
             <div className="absolute inset-0 bg-gradient-radial from-accent/20 to-transparent opacity-70 blur-3xl rounded-full"></div>
             <img 
-              src="https://images.unsplash.com/photo-1639762681057-408e52192e55?q=80&w=2832&auto=format&fit=crop"
-              alt="Lunexa Dashboard" 
+              src="https://images.unsplash.com/photo-1605792657660-596af9009e82?q=80&w=2832&auto=format&fit=crop"
+              alt="Lunexa AI Crypto Trading Dashboard" 
               className="relative z-10 rounded-lg border border-white/10 shadow-2xl"
             />
           </div>
