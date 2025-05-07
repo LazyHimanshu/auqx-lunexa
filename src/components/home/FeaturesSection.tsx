@@ -1,10 +1,10 @@
 
-import { ChartLineUp, Gauge, LockKeyhole, Sliders } from "lucide-react";
+import { ChartLine, Gauge, LockKeyhole, Sliders } from "lucide-react";
 import ScrollAnimate from "../ScrollAnimate";
 
 const features = [
   {
-    icon: <ChartLineUp className="h-8 w-8 text-accent" strokeWidth={1} />,
+    icon: <ChartLine className="h-8 w-8 text-accent" strokeWidth={1} />,
     title: "Advanced AI Analysis",
     description:
       "Our sophisticated AI algorithms analyze market trends, news, and social sentiment in real-time to identify profitable trading opportunities.",
