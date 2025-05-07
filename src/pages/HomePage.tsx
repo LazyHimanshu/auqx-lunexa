@@ -10,6 +10,7 @@ import TestimonialsSection from "@/components/home/TestimonialsSection";
 import PricingSection from "@/components/home/PricingSection";
 import FaqSection from "@/components/home/FaqSection";
 import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
 
 const HomePage = () => {
   useEffect(() => {
@@ -41,8 +42,24 @@ const HomePage = () => {
     
     observeScroll();
     
+    // Add smooth scroll for all anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        if (targetId && targetId !== '#') {
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            targetElement.scrollIntoView({
+              behavior: 'smooth'
+            });
+          }
+        }
+      });
+    });
+    
     return () => {
-      // Cleanup if needed
+      // Cleanup event listeners if needed
     };
   }, []);
 
@@ -60,6 +77,7 @@ const HomePage = () => {
         <FaqSection />
       </main>
       <Footer />
+      <ScrollToTop />
     </div>
   );
 };
