@@ -1,16 +1,12 @@
-
 import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ScrollAnimate from "@/components/ScrollAnimate";
-
 const AboutPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
-
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Navigation />
       <main className="pt-32 pb-24">
         <div className="container mx-auto px-4">
@@ -39,11 +35,7 @@ const AboutPage = () => {
 
             <ScrollAnimate delay={200}>
               <div className="glassmorphic h-full rounded-xl overflow-hidden">
-                <img
-                  src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2048&q=80"
-                  alt="Team collaboration"
-                  className="w-full h-full object-cover"
-                />
+                <img src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2048&q=80" alt="Team collaboration" className="w-full h-full object-cover" />
               </div>
             </ScrollAnimate>
           </div>
@@ -65,16 +57,16 @@ const AboutPage = () => {
               <div className="glassmorphic rounded-xl p-8 h-full">
                 <div className="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center mb-6">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-accent">
-                    <path d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12.0001 4C7.5889 4 4.00012 7.58172 4.00012 12C4.00012 16.4183 7.5889 20 12.0001 20C16.4114 20 20.0001 16.4183 20.0001 12C20.0001 7.58172 16.4114 4 12.0001 4Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12 2V4" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12 20V22" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M4.9282 4.92871L6.3425 6.34292" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M17.6577 17.6569L19.0719 19.0711" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M2 12H4" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M20 12H22" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M4.9282 19.0711L6.3425 17.6569" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M17.6577 6.34292L19.0719 4.92871" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M12.0001 4C7.5889 4 4.00012 7.58172 4.00012 12C4.00012 16.4183 7.5889 20 12.0001 20C16.4114 20 20.0001 16.4183 20.0001 12C20.0001 7.58172 16.4114 4 12.0001 4Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M12 2V4" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M12 20V22" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M4.9282 4.92871L6.3425 6.34292" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M17.6577 17.6569L19.0719 19.0711" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M2 12H4" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M20 12H22" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M4.9282 19.0711L6.3425 17.6569" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M17.6577 6.34292L19.0719 4.92871" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </div>
                 <h3 className="text-xl mb-4">Innovation</h3>
@@ -88,9 +80,9 @@ const AboutPage = () => {
               <div className="glassmorphic rounded-xl p-8 h-full">
                 <div className="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center mb-6">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-accent">
-                    <path d="M20.91 11.12C20.91 16.01 17.36 20.59 12.51 21.93C12.18 22.02 11.82 22.02 11.49 21.93C6.64 20.59 3.09 16.01 3.09 11.12V6.73C3.09 5.91 3.64 4.98 4.4 4.67L10.93 2.11C11.59 1.87 12.43 1.87 13.08 2.11L19.61 4.67C20.36 4.98 20.92 5.91 20.92 6.73V11.12H20.91Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12 12.5C13.1046 12.5 14 11.6046 14 10.5C14 9.39543 13.1046 8.5 12 8.5C10.8954 8.5 10 9.39543 10 10.5C10 11.6046 10.8954 12.5 12 12.5Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12 12.5V15.5" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M20.91 11.12C20.91 16.01 17.36 20.59 12.51 21.93C12.18 22.02 11.82 22.02 11.49 21.93C6.64 20.59 3.09 16.01 3.09 11.12V6.73C3.09 5.91 3.64 4.98 4.4 4.67L10.93 2.11C11.59 1.87 12.43 1.87 13.08 2.11L19.61 4.67C20.36 4.98 20.92 5.91 20.92 6.73V11.12H20.91Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M12 12.5C13.1046 12.5 14 11.6046 14 10.5C14 9.39543 13.1046 8.5 12 8.5C10.8954 8.5 10 9.39543 10 10.5C10 11.6046 10.8954 12.5 12 12.5Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M12 12.5V15.5" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </div>
                 <h3 className="text-xl mb-4">Security</h3>
@@ -104,9 +96,9 @@ const AboutPage = () => {
               <div className="glassmorphic rounded-xl p-8 h-full">
                 <div className="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center mb-6">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-accent">
-                    <path d="M8 12H16" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12 16V8" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M8 12H16" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M12 16V8" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
+                    <path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </div>
                 <h3 className="text-xl mb-4">Accessibility</h3>
@@ -127,11 +119,7 @@ const AboutPage = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                 <div className="text-center">
                   <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
-                    <img 
-                      src="https://randomuser.me/api/portraits/men/35.jpg" 
-                      alt="David Chen" 
-                      className="w-full h-full object-cover"
-                    />
+                    <img alt="David Chen" className="w-full h-full object-cover" src="https://img.freepik.com/free-photo/waist-up-portrait-handsome-serious-unshaven-male-keeps-hands-together-dressed-dark-blue-shirt-has-talk-with-interlocutor-stands-against-white-wall-self-confident-man-freelancer_273609-16320.jpg?ga=GA1.1.2132331690.1745845823&w=740" />
                   </div>
                   <h3 className="text-xl mb-1">David Chen</h3>
                   <p className="text-accent mb-3">CEO & Co-founder</p>
@@ -142,11 +130,7 @@ const AboutPage = () => {
 
                 <div className="text-center">
                   <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
-                    <img 
-                      src="https://randomuser.me/api/portraits/women/45.jpg" 
-                      alt="Elena Rodriguez" 
-                      className="w-full h-full object-cover"
-                    />
+                    <img alt="Elena Rodriguez" className="w-full h-full object-cover" src="https://img.freepik.com/free-photo/confident-man-standing-smiling_53876-13976.jpg?ga=GA1.1.2132331690.1745845823&w=740" />
                   </div>
                   <h3 className="text-xl mb-1">Elena Rodriguez</h3>
                   <p className="text-accent mb-3">CTO & Co-founder</p>
@@ -157,11 +141,7 @@ const AboutPage = () => {
 
                 <div className="text-center">
                   <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
-                    <img 
-                      src="https://randomuser.me/api/portraits/men/42.jpg" 
-                      alt="James Wilson" 
-                      className="w-full h-full object-cover"
-                    />
+                    <img alt="James Wilson" className="w-full h-full object-cover" src="https://img.freepik.com/free-photo/portrait-man-foding-his-hands_171337-15873.jpg?ga=GA1.1.2132331690.1745845823&w=740" />
                   </div>
                   <h3 className="text-xl mb-1">James Wilson</h3>
                   <p className="text-accent mb-3">Head of Trading</p>
@@ -172,11 +152,7 @@ const AboutPage = () => {
 
                 <div className="text-center">
                   <div className="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
-                    <img 
-                      src="https://randomuser.me/api/portraits/women/36.jpg" 
-                      alt="Sophia Kim" 
-                      className="w-full h-full object-cover"
-                    />
+                    <img alt="Sophia Kim" className="w-full h-full object-cover" src="https://img.freepik.com/free-photo/confident-man-standing-smiling_53876-13976.jpg?ga=GA1.1.2132331690.1745845823&w=740" />
                   </div>
                   <h3 className="text-xl mb-1">Sophia Kim</h3>
                   <p className="text-accent mb-3">Head of Product</p>
@@ -202,8 +178,6 @@ const AboutPage = () => {
         </div>
       </main>
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default AboutPage;
