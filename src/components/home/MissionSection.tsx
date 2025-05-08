@@ -5,7 +5,7 @@ const MissionSection = () => {
       <div className="absolute inset-0 bg-gradient-to-br from-purple-700/20 to-blue-900/30 z-0"></div>
       
       {/* Abstract pattern background */}
-      <div className="absolute inset-0 opacity-20 z-0 bg-transparent">
+      <div className="absolute inset-0 opacity-20 z-0 ">
         
       </div>
 
