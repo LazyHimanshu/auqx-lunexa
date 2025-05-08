@@ -106,7 +106,7 @@ const TestimonialsSection = () => {
                 {testimonials.map(testimonial => <div key={testimonial.id} className="glassmorphic min-w-full rounded-xl p-8 md:p-10">
                     <div className="flex flex-col md:flex-row gap-8 items-center">
                       <div className="flex-shrink-0">
-                        <img src={testimonial.image} alt={testimonial.name} className="w-2 h-0 rounded-full object-cover border-4 border-accent/30 shadow-lg" />
+                        <img src={testimonial.image} alt={testimonial.name} className="w-24 h-24 rounded-full object-cover border-4 border-accent/30 shadow-lg" />
                       </div>
                       
                       <div className="flex-1">
