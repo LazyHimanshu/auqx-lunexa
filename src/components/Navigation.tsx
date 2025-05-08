@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
@@ -23,33 +24,51 @@ const Navigation = () => {
   const location = useLocation();
   const isHomePage = location.pathname === "/";
 
-  // Scroll effect to change header style
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      if (window.scrollY > 10) {
+        setIsScrolled(true);
+      } else {
+        setIsScrolled(false);
+      }
     };
+
     window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, []);
 
-  // Lock/unlock body scroll when the mobile menu is open
   useEffect(() => {
-    document.body.style.overflow = isMenuOpen ? "hidden" : "auto";
-    return () => document.body.style.overflow = "auto";
+    if (isMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "auto";
+    }
+
+    return () => {
+      document.body.style.overflow = "auto";
+    };
   }, [isMenuOpen]);
 
-  const handleMenuToggle = () => setIsMenuOpen((prev) => !prev);
-  const closeMenu = () => setIsMenuOpen(false);
+  const handleMenuToggle = () => {
+    setIsMenuOpen(!isMenuOpen);
+  };
+
+  const closeMenu = () => {
+    setIsMenuOpen(false);
+  };
 
   return (
     <header
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled ? "py-3 backdrop-blur-lg bg-background/70" : "py-5 bg-transparent"
+        isScrolled
+          ? "py-3 backdrop-blur-lg bg-background/70"
+          : "py-5 bg-transparent"
       )}
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
-        {/* Logo */}
         <Link to="/" className="text-2xl font-medium tracking-tighter text-white">
           LUNEXA
         </Link>
@@ -60,19 +79,21 @@ const Navigation = () => {
             <a
               key={item.label}
               href={isHomePage ? item.href : `/${item.href}`}
-              className="text-sm text-white hover:text-foreground"
+              className="nav-link text-sm"
             >
               {item.label}
             </a>
           ))}
         </nav>
 
-        {/* Login and Get Started buttons (Desktop) */}
         <div className="hidden md:flex items-center gap-4">
           <a href="/" className="text-sm text-foreground/70 hover:text-foreground">
             Login
           </a>
-          <a href="/#pricing" className="neuro-button text-sm px-5 py-2">
+          <a
+            href="/#pricing"
+            className="neuro-button text-sm px-5 py-2"
+          >
             Get Started
           </a>
         </div>
@@ -90,7 +111,7 @@ const Navigation = () => {
       {/* Mobile Menu */}
       <div
         className={cn(
-          "fixed inset-y-0 right-0 w-full md:hidden bg-background/90 backdrop-blur-lg transform transition-transform duration-300 ease-in-out z-50",
+          "fixed inset-y-0 right-0 w-full md:hidden bg-background backdrop-blur-lg transform transition-transform duration-300 ease-in-out z-50",
           isMenuOpen ? "translate-x-0" : "translate-x-full"
         )}
       >
@@ -100,7 +121,7 @@ const Navigation = () => {
               <a
                 key={item.label}
                 href={isHomePage ? item.href : `/${item.href}`}
-                className="text-xl font-light text-white"
+                className="text-xl font-light"
                 onClick={closeMenu}
               >
                 {item.label}
@@ -108,7 +129,6 @@ const Navigation = () => {
             ))}
           </nav>
 
-          {/* Mobile Login and Get Started */}
           <div className="mt-auto flex flex-col gap-4">
             <a
               href="/"
