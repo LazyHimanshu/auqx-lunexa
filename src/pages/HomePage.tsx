@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/home/HeroSection";
@@ -11,13 +10,11 @@ import PricingSection from "@/components/home/PricingSection";
 import FaqSection from "@/components/home/FaqSection";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
-
 const HomePage = () => {
   useEffect(() => {
     const observeScroll = () => {
       const sections = document.querySelectorAll('.scroll-section');
-      
-      const observer = new IntersectionObserver((entries) => {
+      const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
             entry.target.classList.add('appear');
@@ -26,22 +23,19 @@ const HomePage = () => {
         });
       }, {
         threshold: 0.15,
-        rootMargin: "0px 0px -50px 0px",
+        rootMargin: "0px 0px -50px 0px"
       });
-      
       sections.forEach(section => {
         observer.observe(section);
       });
-      
       return () => {
         sections.forEach(section => {
           observer.unobserve(section);
         });
       };
     };
-    
     observeScroll();
-    
+
     // Add smooth scroll for all anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function (e) {
@@ -57,16 +51,13 @@ const HomePage = () => {
         }
       });
     });
-    
     return () => {
       // Cleanup event listeners if needed
     };
   }, []);
-
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Navigation />
-      <main>
+      <main className="overflow-x-hidden">
         <HeroSection />
         <FeaturedSection />
         <FeaturesSection />
@@ -78,8 +69,6 @@ const HomePage = () => {
       </main>
       <Footer />
       <ScrollToTop />
-    </div>
-  );
+    </div>;
 };
-
 export default HomePage;
