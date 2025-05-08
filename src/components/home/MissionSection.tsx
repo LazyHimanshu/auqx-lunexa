@@ -1,8 +1,10 @@
 import ScrollAnimate from "../ScrollAnimate";
+
 const MissionSection = () => {
-  return <section id="mission" className="py-24 relative overflow-hidden bg-background">
-      {/* Radial gradient background only */}
-      <div className="absolute inset-0 "></div>
+  return (
+    <section id="mission" className="relative z-10 py-24 bg-background overflow-hidden">
+      {/* Radial gradient background (same as others) */}
+      <div className="absolute inset-0 bg-gradient-radial from-[#2e026d]/20 via-background to-background z-0" />
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
@@ -11,76 +13,51 @@ const MissionSection = () => {
               Our Mission
             </h2>
             <p className="text-lg text-foreground/70 max-w-3xl mx-auto">
-              We're on a mission to democratize AI-powered crypto trading, making it accessible and intuitive for everyone.
+              We’re committed to making AI-driven crypto trading accessible, secure, and intuitive for everyone.
             </p>
           </ScrollAnimate>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* Card 1 */}
           <ScrollAnimate>
-            <div className="\n h-full flex flex-col justify-center">
-              <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-r from-accent to-primary flex items-center justify-center shadow-glow">
-                    <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <circle cx="12" cy="12" r="4" />
-                      <line x1="4" y1="12" x2="5" y2="12" />
-                      <line x1="19" y1="12" x2="20" y2="12" />
-                      <line x1="12" y1="4" x2="12" y2="5" />
-                      <line x1="12" y1="19" x2="12" y2="20" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-medium bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-2">
-                      Democratizing Trading
-                    </h3>
-                    <p className="text-foreground/70">
-                      We believe that everyone should have access to sophisticated crypto trading strategies, not just institutions.
-                    </p>
-                  </div>
-                </div>
+            <div className="bg-background/50 backdrop-blur-md border border-white/10 rounded-xl p-6 md:p-8 shadow-glow">
+              <h3 className="text-xl font-semibold text-white mb-2">
+                Democratizing Trading
+              </h3>
+              <p className="text-foreground/70">
+                We believe advanced trading tools should be available to all, not just institutions.
+              </p>
+            </div>
+          </ScrollAnimate>
 
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-r from-accent to-primary flex items-center justify-center shadow-glow">
-                    <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2Z" />
-                      <path d="M14 2v6h6" />
-                      <line x1="12" y1="12" x2="12" y2="18" />
-                      <polyline points="9 15 12 12 15 15" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-medium bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-2">
-                      Founded by Experts
-                    </h3>
-                    <p className="text-foreground/70">
-                      Our team combines deep expertise in AI research and cryptocurrency markets to deliver powerful trading solutions.
-                    </p>
-                  </div>
-                </div>
+          {/* Card 2 */}
+          <ScrollAnimate>
+            <div className="bg-background/50 backdrop-blur-md border border-white/10 rounded-xl p-6 md:p-8 shadow-glow">
+              <h3 className="text-xl font-semibold text-white mb-2">
+                AI & Crypto Experts
+              </h3>
+              <p className="text-foreground/70">
+                Our team blends deep AI research experience with real-world crypto trading knowledge.
+              </p>
+            </div>
+          </ScrollAnimate>
 
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-r from-accent to-primary flex items-center justify-center shadow-glow">
-                    <svg width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.73Z" />
-                      <polyline points="3.27 7 12 12 20.73 7" />
-                      <line x1="12" y1="22" x2="12" y2="12" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-medium bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-2">
-                      Human-Centered Design
-                    </h3>
-                    <p className="text-foreground/70">
-                      We've built our platform with an intuitive interface that combines powerful AI with exceptional user experience.
-                    </p>
-                  </div>
-                </div>
-              </div>
+          {/* Card 3 */}
+          <ScrollAnimate>
+            <div className="bg-background/50 backdrop-blur-md border border-white/10 rounded-xl p-6 md:p-8 shadow-glow">
+              <h3 className="text-xl font-semibold text-white mb-2">
+                Human-Centered Design
+              </h3>
+              <p className="text-foreground/70">
+                Our platform is built for users — intuitive, sleek, and optimized for seamless experience.
+              </p>
             </div>
           </ScrollAnimate>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default MissionSection;
