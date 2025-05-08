@@ -1,10 +1,8 @@
 import ScrollAnimate from "../ScrollAnimate";
-
 const MissionSection = () => {
-  return (
-    <section id="mission" className="py-24 relative overflow-hidden bg-background">
+  return <section id="mission" className="py-24 relative overflow-hidden bg-background">
       {/* Radial gradient background only */}
-      <div className="absolute inset-0 bg-gradient-radial from-accent/10 via-background/80 to-background z-0"></div>
+      <div className="absolute inset-0 "></div>
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
@@ -20,7 +18,7 @@ const MissionSection = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <ScrollAnimate>
-            <div className="glassmorphic rounded-xl p-8 shadow-lg border border-white/10 h-full flex flex-col justify-center">
+            <div className="\n h-full flex flex-col justify-center">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-r from-accent to-primary flex items-center justify-center shadow-glow">
@@ -83,8 +81,6 @@ const MissionSection = () => {
           </ScrollAnimate>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default MissionSection;
