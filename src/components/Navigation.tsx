@@ -23,40 +23,26 @@ const Navigation = () => {
   const location = useLocation();
   const isHomePage = location.pathname === "/";
 
+  // Handle scroll to toggle background blur
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 10) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
+      setIsScrolled(window.scrollY > 10);
     };
-
     window.addEventListener("scroll", handleScroll);
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Lock/unlock body scroll when the mobile menu is open
   useEffect(() => {
-    if (isMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
-
-    return () => {
-      document.body.style.overflow = "auto";
-    };
+    document.body.style.overflow = isMenuOpen ? "hidden" : "auto";
+    return () => document.body.style.overflow = "auto";
   }, [isMenuOpen]);
 
   const handleMenuToggle = () => {
     setIsMenuOpen(!isMenuOpen);
   };
 
-  const closeMenu = () => {
-    setIsMenuOpen(false);
-  };
+  const closeMenu = () => setIsMenuOpen(false);
 
   return (
     <header
@@ -68,6 +54,7 @@ const Navigation = () => {
       )}
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
+        {/* Logo */}
         <Link to="/" className="text-2xl font-medium tracking-tighter text-white">
           LUNEXA
         </Link>
@@ -85,14 +72,12 @@ const Navigation = () => {
           ))}
         </nav>
 
+        {/* Desktop Login and Get Started */}
         <div className="hidden md:flex items-center gap-4">
           <a href="/" className="text-sm text-foreground/70 hover:text-foreground">
             Login
           </a>
-          <a
-            href="/#pricing"
-            className="neuro-button text-sm px-5 py-2"
-          >
+          <a href="/#pricing" className="neuro-button text-sm px-5 py-2">
             Get Started
           </a>
         </div>
@@ -128,6 +113,7 @@ const Navigation = () => {
             ))}
           </nav>
 
+          {/* Mobile Login and Get Started */}
           <div className="mt-auto flex flex-col gap-4">
             <a
               href="/"
