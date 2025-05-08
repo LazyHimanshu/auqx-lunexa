@@ -1,4 +1,6 @@
+
 import ScrollAnimate from "../ScrollAnimate";
+
 const steps = [{
   icon: "/lovable-uploads/f4fa6368-d031-460a-9085-7d5cf1aad90e.png",
   title: "Connect Your Wallet",
@@ -12,6 +14,7 @@ const steps = [{
   title: "Automate Your Trading",
   description: "Let Lunexa analyze market trends and execute trades on your behalf based on sophisticated AI algorithms."
 }];
+
 const HowItWorksSection = () => {
   return <section id="how-it-works" className="py-24">
       <div className="container mx-auto px-4">
@@ -27,8 +30,8 @@ const HowItWorksSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {steps.map((step, index) => <ScrollAnimate key={step.title} delay={index * 150}>
               <div className="glassmorphic rounded-xl p-8 h-full flex flex-col items-center text-center">
-                <div className="w-16 h-16 mb-6 flex items-center justify-center rounded-full bg-accent/20">
-                  <img src={step.icon} alt={step.title} className="w-8 h-8 object-cover" />
+                <div className="w-20 h-20 mb-6 flex items-center justify-center rounded-full bg-gradient-to-br from-accent/40 to-primary/20">
+                  <img src={step.icon} alt={step.title} className="w-10 h-10 object-contain" />
                 </div>
                 <h3 className="text-xl mb-4">{step.title}</h3>
                 <p className="opacity-70">{step.description}</p>
@@ -38,4 +41,5 @@ const HowItWorksSection = () => {
       </div>
     </section>;
 };
+
 export default HowItWorksSection;

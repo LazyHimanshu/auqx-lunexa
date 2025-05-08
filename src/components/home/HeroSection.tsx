@@ -146,13 +146,15 @@ const HeroSection = () => {
         </div>
 
         <ScrollAnimate threshold={0.1}>
-          <div className="mt-16 md:mt-20 relative max-w-5xl mx-auto">
+          <div className="mt-16 md:mt-20 relative max-w-4xl mx-auto">
             <div className="absolute inset-0 bg-gradient-radial from-accent/20 to-transparent opacity-70 blur-3xl rounded-full"></div>
-            <img 
-              src="https://images.unsplash.com/photo-1605792657660-596af9009e82?q=80&w=2832&auto=format&fit=crop"
-              alt="Lunexa AI Crypto Trading Dashboard" 
-              className="relative z-10 rounded-lg border border-white/10 shadow-2xl"
-            />
+            <div className="relative rounded-lg border border-white/10 shadow-2xl overflow-hidden aspect-[16/9]">
+              <img 
+                src="https://img.freepik.com/free-vector/futuristic-crypto-trading-platform-concept_23-2149206950.jpg" 
+                alt="Lunexa AI Crypto Trading Dashboard" 
+                className="w-full h-full object-cover"
+              />
+            </div>
           </div>
         </ScrollAnimate>
       </div>
