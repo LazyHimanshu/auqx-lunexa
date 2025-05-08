@@ -1,4 +1,3 @@
-
 import { useState, useRef, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import ScrollAnimate from "../ScrollAnimate";
@@ -17,7 +16,7 @@ const testimonials: Testimonial[] = [
     id: 1,
     name: "Michael Chen",
     position: "Financial Advisor",
-    image: "https://randomuser.me/api/portraits/men/32.jpg",
+    image: "https://images.unsplash.com/photo-1581494644041-7d056e9f5d94",
     quote: "I recommend Lunexa to all my clients interested in crypto markets. The risk management features give them peace of mind while the AI maximizes their opportunities.",
     result: "Reduced risk exposure by 35%"
   },
@@ -25,7 +24,7 @@ const testimonials: Testimonial[] = [
     id: 2,
     name: "Sarah Johnson",
     position: "Day Trader",
-    image: "https://randomuser.me/api/portraits/women/44.jpg",
+    image: "https://images.unsplash.com/photo-1508050417222-5888f1ab47cf",
     quote: "As a full-time trader, Lunexa has revolutionized my approach. The AI notifications for market movements have helped me catch opportunities I would have otherwise missed.",
     result: "Improved portfolio performance by 28%"
   },
@@ -33,7 +32,7 @@ const testimonials: Testimonial[] = [
     id: 3,
     name: "Alex Rodriguez",
     position: "Tech Entrepreneur",
-    image: "https://randomuser.me/api/portraits/men/67.jpg",
+    image: "https://images.unsplash.com/photo-1605561031337-5cb139433d7d",
     quote: "The automation features in Lunexa are incredible. I can set my strategy parameters and let the AI handle the rest, freeing up my time to focus on my business.",
     result: "Automated 85% of trading decisions"
   },
@@ -41,7 +40,7 @@ const testimonials: Testimonial[] = [
     id: 4,
     name: "Emma Wilson",
     position: "Crypto Investor",
-    image: "https://randomuser.me/api/portraits/women/29.jpg",
+    image: "https://images.unsplash.com/photo-1604283551420-91b313b7dbd9",
     quote: "I was skeptical about AI trading tools until I tried Lunexa. The platform's intuitive design combined with powerful analytics has transformed my investment approach.",
     result: "+42% returns in first quarter"
   }
@@ -138,7 +137,7 @@ const TestimonialsSection = () => {
                         <img 
                           src={testimonial.image} 
                           alt={testimonial.name} 
-                          className="w-20 h-20 rounded-full object-cover border-2 border-accent/30"
+                          className="w-24 h-24 rounded-full object-cover border-4 border-accent/30 shadow-lg"
                         />
                       </div>
                       
