@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
@@ -111,7 +110,7 @@ const Navigation = () => {
       {/* Mobile Menu */}
       <div
         className={cn(
-          "fixed inset-y-0 right-0 w-full md:hidden bg-background backdrop-blur-lg transform transition-transform duration-300 ease-in-out z-50",
+          "fixed inset-y-0 right-0 w-full md:hidden bg-background/90 backdrop-blur-lg transform transition-transform duration-300 ease-in-out z-50",
           isMenuOpen ? "translate-x-0" : "translate-x-full"
         )}
       >
