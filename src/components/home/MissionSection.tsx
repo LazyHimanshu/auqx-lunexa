@@ -1,59 +1,50 @@
+import { Brain, Compass, ShieldCheck } from "lucide-react";
 import ScrollAnimate from "../ScrollAnimate";
+
+const missions = [
+  {
+    icon: <Brain className="h-8 w-8 text-accent" strokeWidth={1} />,
+    title: "Empower Traders with AI",
+    description:
+      "Leverage cutting-edge artificial intelligence to give traders insights and automation for smarter decisions.",
+  },
+  {
+    icon: <Compass className="h-8 w-8 text-accent" strokeWidth={1} />,
+    title: "Simplify Trading Strategies",
+    description:
+      "Make crypto trading accessible by offering simplified, customizable, and automated strategy templates.",
+  },
+  {
+    icon: <ShieldCheck className="h-8 w-8 text-accent" strokeWidth={1} />,
+    title: "Prioritize Security & Trust",
+    description:
+      "Maintain top-tier security through encryption, multi-sig wallets, and biometric authentication for user protection.",
+  },
+];
 
 const MissionSection = () => {
   return (
-    <section id="mission" className="relative z-10 py-24 bg-background overflow-hidden">
-      {/* Radial gradient background (same as others) */}
-      <div className="absolute inset-0 bg-gradient-radial from-[#2e026d]/20 via-background to-background z-0" />
-
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="text-center mb-16">
-          <ScrollAnimate>
-            <h2 className="text-4xl md:text-5xl font-light bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-6">
-              Our Mission
-            </h2>
-            <p className="text-lg text-foreground/70 max-w-3xl mx-auto">
-              We’re committed to making AI-driven crypto trading accessible, secure, and intuitive for everyone.
+    <section id="mission" className="py-24">
+      <div className="container mx-auto px-4">
+        <ScrollAnimate>
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl mb-4">Our Mission</h2>
+            <p className="text-lg opacity-70 max-w-2xl mx-auto">
+              At Lunexa, our mission is to democratize access to AI-powered trading by blending innovation, simplicity, and military-grade security.
             </p>
-          </ScrollAnimate>
-        </div>
+          </div>
+        </ScrollAnimate>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Card 1 */}
-          <ScrollAnimate>
-            <div className="bg-background/50 backdrop-blur-md border border-white/10 rounded-xl p-6 md:p-8 shadow-glow">
-              <h3 className="text-xl font-semibold text-white mb-2">
-                Democratizing Trading
-              </h3>
-              <p className="text-foreground/70">
-                We believe advanced trading tools should be available to all, not just institutions.
-              </p>
-            </div>
-          </ScrollAnimate>
-
-          {/* Card 2 */}
-          <ScrollAnimate>
-            <div className="bg-background/50 backdrop-blur-md border border-white/10 rounded-xl p-6 md:p-8 shadow-glow">
-              <h3 className="text-xl font-semibold text-white mb-2">
-                AI & Crypto Experts
-              </h3>
-              <p className="text-foreground/70">
-                Our team blends deep AI research experience with real-world crypto trading knowledge.
-              </p>
-            </div>
-          </ScrollAnimate>
-
-          {/* Card 3 */}
-          <ScrollAnimate>
-            <div className="bg-background/50 backdrop-blur-md border border-white/10 rounded-xl p-6 md:p-8 shadow-glow">
-              <h3 className="text-xl font-semibold text-white mb-2">
-                Human-Centered Design
-              </h3>
-              <p className="text-foreground/70">
-                Our platform is built for users — intuitive, sleek, and optimized for seamless experience.
-              </p>
-            </div>
-          </ScrollAnimate>
+          {missions.map((mission, index) => (
+            <ScrollAnimate key={mission.title} delay={index * 100} className="h-full">
+              <div className="glassmorphic rounded-xl p-8 h-full">
+                <div className="mb-6">{mission.icon}</div>
+                <h3 className="text-xl mb-4">{mission.title}</h3>
+                <p className="opacity-70">{mission.description}</p>
+              </div>
+            </ScrollAnimate>
+          ))}
         </div>
       </div>
     </section>
