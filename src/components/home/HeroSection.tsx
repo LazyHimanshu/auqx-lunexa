@@ -1,27 +1,21 @@
-
 import { useEffect, useState, useRef } from "react";
 import { ArrowRight } from "lucide-react";
 import ScrollAnimate from "../ScrollAnimate";
-
 const HeroSection = () => {
   const [loaded, setLoaded] = useState(false);
   const earthContainerRef = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoaded(true);
     }, 100);
-
     return () => clearTimeout(timer);
   }, []);
-
   useEffect(() => {
     // Initialize 3D Earth animation
     if (earthContainerRef.current) {
       const script = document.createElement("script");
       script.src = "https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js";
       script.async = true;
-      
       script.onload = () => {
         // Load and initialize earth animation after Three.js loads
         const initEarth = document.createElement("script");
@@ -96,10 +90,8 @@ const HeroSection = () => {
         `;
         document.body.appendChild(initEarth);
       };
-      
       document.body.appendChild(script);
     }
-    
     return () => {
       // Clean up
       const scripts = document.querySelectorAll("script");
@@ -110,22 +102,12 @@ const HeroSection = () => {
       });
     };
   }, []);
-
-  return (
-    <section className="pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden relative">
+  return <section className="pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden relative">
       {/* 3D Earth Background */}
-      <div 
-        id="earth-container" 
-        ref={earthContainerRef}
-        className="absolute inset-0 z-0 opacity-40"
-      ></div>
+      <div id="earth-container" ref={earthContainerRef} className="absolute inset-0 z-0 opacity-40"></div>
       
       <div className="container relative z-10 mx-auto px-4 text-center">
-        <div 
-          className={`transition-all duration-700 transform ${
-            loaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"
-          }`}
-        >
+        <div className={`transition-all duration-700 transform ${loaded ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0"}`}>
           <span className="inline-block px-4 py-1.5 rounded-full text-xs tracking-wider bg-accent/20 text-accent mb-6">
             NEXT GENERATION OF CRYPTO TRADING
           </span>
@@ -149,17 +131,11 @@ const HeroSection = () => {
           <div className="mt-16 md:mt-20 relative max-w-4xl mx-auto">
             <div className="absolute inset-0 bg-gradient-radial from-accent/20 to-transparent opacity-70 blur-3xl rounded-full"></div>
             <div className="relative rounded-lg border border-white/10 shadow-2xl overflow-hidden aspect-[16/9]">
-              <img 
-                src="https://img.freepik.com/free-vector/futuristic-crypto-trading-platform-concept_23-2149206950.jpg" 
-                alt="Lunexa AI Crypto Trading Dashboard" 
-                className="w-full h-full object-cover"
-              />
+              <img alt="Lunexa AI Crypto Trading Dashboard" className="w-full h-full object-cover" src="https://img.freepik.com/free-photo/businessman-interacting-with-futuristic-graphics_23-2151003693.jpg?ga=GA1.1.2132331690.1745845823&semt=ais_hybrid&w=740" />
             </div>
           </div>
         </ScrollAnimate>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default HeroSection;
