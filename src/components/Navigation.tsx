@@ -64,7 +64,7 @@ const Navigation = () => {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+        "w-full z-50 transition-all duration-300",
         isScrolled
           ? "py-3"
           : "py-5"
@@ -82,27 +82,27 @@ const Navigation = () => {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-4 lg:gap-8">
           {navItems.map((item) => (
             <Link
               key={item.label}
               to={item.href}
               onClick={handleNavLinkClick}
-              className="nav-link text-sm transition-all hover:text-primary"
+              className="nav-link text-sm whitespace-nowrap transition-all hover:text-primary"
             >
               {item.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
-          <Link to="/" className="text-sm text-foreground/70 hover:text-foreground transition-all">
+        <div className="hidden md:flex items-center gap-3 lg:gap-4">
+          <Link to="/" className="text-sm text-foreground/70 hover:text-foreground transition-all whitespace-nowrap px-2">
             Login
           </Link>
           <Link
             to="/#pricing"
             onClick={handleNavLinkClick}
-            className="neuro-button text-sm px-5 py-2"
+            className="neuro-button text-sm px-4 py-1.5 lg:px-5 lg:py-2 whitespace-nowrap"
           >
             Get Started
           </Link>
