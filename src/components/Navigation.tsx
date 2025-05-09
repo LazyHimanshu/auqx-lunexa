@@ -69,7 +69,7 @@ const Navigation = () => {
     >
       <div
         className={cn(
-          "w-full px-4 py-3 flex items-center justify-between",
+          "w-full max-w-[1440px] mx-auto px-4 py-3 flex items-center justify-between",
           "transition-all duration-300",
           isScrolled
             ? "bg-card/40 backdrop-blur-lg border border-white/10 shadow-glass px-4 py-2"
