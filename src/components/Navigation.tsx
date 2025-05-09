@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { 
@@ -64,17 +64,17 @@ const Navigation = () => {
   return (
     <header
       className={cn(
-        "w-full z-50 transition-all duration-300",
+        "fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300",
         isScrolled
-          ? "py-3"
-          : "py-5"
+          ? "py-2"
+          : "py-4"
       )}
     >
       <div className={cn(
         "container mx-auto px-4 flex items-center justify-between",
-        "backdrop-blur-lg rounded-none md:rounded-full",
+        "transition-all duration-300",
         isScrolled 
-          ? "bg-background/60 border border-white/5 shadow-lg" 
+          ? "bg-card/40 backdrop-blur-lg border border-white/10 shadow-glass rounded-lg md:rounded-full" 
           : "bg-transparent"
       )}>
         <Link to="/" className="text-2xl font-medium tracking-tighter text-white">
