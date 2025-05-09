@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import ScrollAnimate from "../ScrollAnimate";
+
 interface Testimonial {
   id: number;
   name: string;
@@ -9,41 +11,44 @@ interface Testimonial {
   quote: string;
   result: string;
 }
+
 const testimonials: Testimonial[] = [{
   id: 1,
   name: "Michael Chen",
   position: "Financial Advisor",
-  image: "https://images.unsplash.com/photo-1581494644041-7d056e9f5d94",
+  image: "https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=634&q=80",
   quote: "I recommend Lunexa to all my clients interested in crypto markets. The risk management features give them peace of mind while the AI maximizes their opportunities.",
   result: "Reduced risk exposure by 35%"
 }, {
   id: 2,
   name: "Sarah Johnson",
   position: "Day Trader",
-  image: "https://images.unsplash.com/photo-1508050417222-5888f1ab47cf",
+  image: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=634&q=80",
   quote: "As a full-time trader, Lunexa has revolutionized my approach. The AI notifications for market movements have helped me catch opportunities I would have otherwise missed.",
   result: "Improved portfolio performance by 28%"
 }, {
   id: 3,
   name: "Alex Rodriguez",
   position: "Tech Entrepreneur",
-  image: "https://images.unsplash.com/photo-1605561031337-5cb139433d7d",
+  image: "https://images.unsplash.com/photo-1566492031773-4f4e44671857?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=634&q=80",
   quote: "The automation features in Lunexa are incredible. I can set my strategy parameters and let the AI handle the rest, freeing up my time to focus on my business.",
   result: "Automated 85% of trading decisions"
 }, {
   id: 4,
   name: "Emma Wilson",
   position: "Crypto Investor",
-  image: "https://images.unsplash.com/photo-1604283551420-91b313b7dbd9",
+  image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=634&q=80",
   quote: "I was skeptical about AI trading tools until I tried Lunexa. The platform's intuitive design combined with powerful analytics has transformed my investment approach.",
   result: "+42% returns in first quarter"
 }];
+
 const TestimonialsSection = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
   const testimonialsRef = useRef<HTMLDivElement>(null);
   const [touchStart, setTouchStart] = useState<number | null>(null);
   const [touchEnd, setTouchEnd] = useState<number | null>(null);
+  
   const nextTestimonial = () => {
     if (!isAnimating) {
       setIsAnimating(true);
@@ -86,6 +91,7 @@ const TestimonialsSection = () => {
     }, 8000);
     return () => clearInterval(timer);
   }, []);
+  
   return <section id="testimonials" className="py-24">
       <div className="container mx-auto px-4">
         <ScrollAnimate>
@@ -106,7 +112,10 @@ const TestimonialsSection = () => {
                 {testimonials.map(testimonial => <div key={testimonial.id} className="glassmorphic min-w-full rounded-xl p-8 md:p-10">
                     <div className="flex flex-col md:flex-row gap-8 items-center">
                       <div className="flex-shrink-0">
-                        <img src={testimonial.image} alt={testimonial.name} className="w-24 h-24 rounded-full object-cover border-4 border-accent/30 shadow-lg" />
+                        <Avatar className="w-24 h-24 border-4 border-accent/30 shadow-lg">
+                          <AvatarImage src={testimonial.image} alt={testimonial.name} className="object-cover" />
+                          <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                        </Avatar>
                       </div>
                       
                       <div className="flex-1">
@@ -147,4 +156,5 @@ const TestimonialsSection = () => {
       </div>
     </section>;
 };
+
 export default TestimonialsSection;

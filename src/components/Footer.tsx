@@ -31,7 +31,7 @@ const Footer = () => {
               <li><Link to="/about" className="text-sm opacity-70 hover:opacity-100 transition-opacity">About Us</Link></li>
               <li><Link to="/blog" className="text-sm opacity-70 hover:opacity-100 transition-opacity">Blog</Link></li>
               <li><Link to="/contact" className="text-sm opacity-70 hover:opacity-100 transition-opacity">Contact Us</Link></li>
-              <li><a href="/" className="text-sm opacity-70 hover:opacity-100 transition-opacity">Careers</a></li>
+              <li><Link to="/careers" className="text-sm opacity-70 hover:opacity-100 transition-opacity">Careers</Link></li>
             </ul>
           </div>
           
