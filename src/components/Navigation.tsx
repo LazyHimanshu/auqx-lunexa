@@ -74,7 +74,7 @@ const Navigation = () => {
         "container mx-auto px-4 flex items-center justify-between",
         "transition-all duration-300",
         isScrolled 
-          ? "bg-card/40 backdrop-blur-lg border border-white/10 shadow-glass rounded-lg md:rounded-full" 
+          ? "bg-card/40 backdrop-blur-lg border border-white/10 shadow-glass px-4 py-2" 
           : "bg-transparent"
       )}>
         <Link to="/" className="text-2xl font-medium tracking-tighter text-white">
