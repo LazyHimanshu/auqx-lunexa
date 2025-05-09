@@ -129,6 +129,32 @@
   .animate-blur-in {
     animation: blurIn 1s ease-out forwards;
   }
+  
+  /* Image sizing constraints */
+  .responsive-image {
+    @apply max-w-full max-h-80 object-contain object-center;
+  }
+  
+  .small-image {
+    @apply max-w-[250px] max-h-[250px] object-cover;
+  }
+  
+  .icon-image {
+    @apply w-16 h-16 object-contain;
+  }
+  
+  /* Glass morphism enhancements */
+  .glass-nav {
+    @apply backdrop-blur-xl bg-background/30 border-b border-white/5 shadow-lg;
+  }
+  
+  .glass-card {
+    @apply bg-card/40 backdrop-blur-md border border-white/10 shadow-glass;
+  }
+  
+  .glass-drawer {
+    @apply bg-background/60 backdrop-blur-xl border-l border-white/10;
+  }
 }
 
 @keyframes float {

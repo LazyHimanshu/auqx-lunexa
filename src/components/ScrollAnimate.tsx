@@ -6,13 +6,15 @@ interface ScrollAnimateProps {
   threshold?: number;
   delay?: number;
   className?: string;
+  animation?: 'fade-in-up' | 'fade-in' | 'slide-up' | 'slide-down' | 'slide-left' | 'slide-right' | 'blur-in';
 }
 
 const ScrollAnimate = ({ 
   children, 
   threshold = 0.15, 
   delay = 0,
-  className = "" 
+  className = "",
+  animation = "fade-in-up"
 }: ScrollAnimateProps) => {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -22,6 +24,9 @@ const ScrollAnimate = ({
         if (entry.isIntersecting) {
           setTimeout(() => {
             entry.target.classList.add("appear");
+            if (animation) {
+              entry.target.classList.add(`animate-${animation}`);
+            }
           }, delay);
           observer.unobserve(entry.target);
         }
@@ -43,7 +48,7 @@ const ScrollAnimate = ({
         observer.unobserve(currentRef);
       }
     };
-  }, [threshold, delay]);
+  }, [threshold, delay, animation]);
 
   return (
     <div ref={ref} className={`scroll-section ${className}`}>
