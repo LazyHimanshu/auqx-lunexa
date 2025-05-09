@@ -41,7 +41,7 @@ const AboutPage = () => {
           </div>
 
           <ScrollAnimate>
-            <div className="max-w-3xl mx-auto mb-20">
+            <div className="max-w-3xl mx-5 mb-20">
               <h2 className="text-3xl mb-6">Our Vision</h2>
               <p className="text-lg opacity-70 mb-6">
                 We envision a future where the sophisticated trading tools and insights traditionally reserved for institutional investors are available to everyone, regardless of their experience or capital.
